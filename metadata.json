@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Dayne Faulks"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "A sleek Pomodoro focus timer with circular progress ring, desktop notifications, sound alerts, and session tracking",
+        "EnabledByDefault": true,
+        "Icon": "chronometer",
+        "Id": "com.pomodoro.timer",
+        "License": "MIT",
+        "Name": "Pomodoro Timer",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

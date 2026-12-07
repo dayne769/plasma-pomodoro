@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="focusMinutes" type="Int">
+            <label>Focus session duration in minutes</label>
+            <default>25</default>
+            <min>1</min>
+            <max>180</max>
+        </entry>
+        <entry name="shortBreakMinutes" type="Int">
+            <label>Short break duration in minutes</label>
+            <default>5</default>
+            <min>1</min>
+            <max>60</max>
+        </entry>
+        <entry name="longBreakMinutes" type="Int">
+            <label>Long break duration in minutes</label>
+            <default>15</default>
+            <min>1</min>
+            <max>90</max>
+        </entry>
+        <entry name="longBreakInterval" type="Int">
+            <label>Number of focus sessions before a long break</label>
+            <default>4</default>
+            <min>1</min>
+            <max>12</max>
+        </entry>
+        <entry name="autoStartBreaks" type="Bool">
+            <label>Automatically start break timers after a focus session</label>
+            <default>false</default>
+        </entry>
+        <entry name="autoStartFocus" type="Bool">
+            <label>Automatically start the next focus session after a break</label>
+            <default>false</default>
+        </entry>
+        <entry name="showNotifications" type="Bool">
+            <label>Show KDE desktop notifications when a phase finishes</label>
+            <default>true</default>
+        </entry>
+        <entry name="playSound" type="Bool">
+            <label>Play an audio alert when a phase finishes</label>
+            <default>true</default>
+        </entry>
+        <entry name="soundPreset" type="String">
+            <label>Sound preset identifier</label>
+            <default>ocean-bell</default>
+        </entry>
+        <entry name="customSoundUrl" type="String">
+            <label>Custom audio file URL or path</label>
+            <default></default>
+        </entry>
+        <entry name="soundVolume" type="Int">
+            <label>Alert sound volume (0 to 100)</label>
+            <default>80</default>
+            <min>0</min>
+            <max>100</max>
+        </entry>
+        <entry name="showPanelTimerText" type="Bool">
+            <label>Show remaining countdown text in the panel</label>
+            <default>true</default>
+        </entry>
+        <entry name="showPanelSeconds" type="Bool">
+            <label>Include seconds in the panel countdown text</label>
+            <default>true</default>
+        </entry>
+        <entry name="showPanelProgressRing" type="Bool">
+            <label>Draw circular progress ring around the panel icon</label>
+            <default>true</default>
+        </entry>
+        <entry name="useSystemThemeColors" type="Bool">
+            <label>Use Plasma theme colors instead of Pomodoro accent colors</label>
+            <default>false</default>
+        </entry>
+        <entry name="currentTaskLabel" type="String">
+            <label>Optional focus task label</label>
+            <default></default>
+        </entry>
+        <entry name="completedTodayCount" type="Int">
+            <label>Number of focus sessions completed today</label>
+            <default>0</default>
+        </entry>
+        <entry name="completedTodayDate" type="String">
+            <label>ISO date string (YYYY-MM-DD) for daily completion counter</label>
+            <default></default>
+        </entry>
+    </group>
+</kcfg>
