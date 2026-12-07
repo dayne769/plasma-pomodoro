@@ -148,6 +148,8 @@ plasma-pomodoro/
 ```
 
 ---
+Author: 
+Dayne Faulks
 
 ## License
 
